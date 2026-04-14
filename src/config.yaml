@@ -1,0 +1,42 @@
+project:
+  name: digital_twin_icu
+  quick_mode: true
+  random_seed: 42
+
+paths:
+  prepared_icu_csv: data/raw/mimic_icu_prepared.csv
+  raw_mimic_csv: data/raw/mimic_icu.csv
+  kaggle_download_dir: data/raw/kaggle
+  literature_csv: data/literature/literature_summary_template.csv
+
+data:
+  target_column: adverse_outcome
+  ingestion:
+    mode: demo
+    allow_kaggle_pull: false
+    kaggle_dataset: ""
+    kaggle_filename: ""
+  synthetic:
+    enabled: true
+    n_samples: 500
+    icu_stay_hours_min: 6
+    icu_stay_hours_max: 240
+
+features:
+  categorical:
+    - gender
+    - ventilation_status
+    - vasopressor
+  numeric:
+    - age
+    - heart_rate
+    - mean_arterial_pressure
+    - lactate
+    - creatinine
+    - sofa_score
+    - icu_stay_hours
+
+model:
+  type: logistic_regression
+  test_size: 0.2
+  max_iter: 300

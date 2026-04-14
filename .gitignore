@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data artifacts
+data/raw/*
+!data/raw/.gitkeep
+*.parquet
+*.feather
+
+# Local credentials and secrets
+kaggle.json
+.env
+
+# Outputs
+outputs/
+models/

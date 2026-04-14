@@ -1,0 +1,9 @@
+paper_id,title,year,dataset,cohort_size,model_family,sub_method,features_summary,primary_outcome,reported_metric,metric_value,effect_size,ci_lower,ci_upper,p_value,notes
+EXAMPLE-001,Sample ICU Risk Prediction,2020,MIMIC-IV,12000,Gradient Boosting,XGBoost,"Vitals + Labs + Comorbidity",Mortality,AUROC,0.84,0.21,0.12,0.30,0.004,"Replace with actual paper details"
+EXAMPLE-002,RL for Sepsis Treatment,2021,eICU,35000,Offline RL,Fitted Q Iteration,"State-action trajectories",SOFA improvement,Delta SOFA,-0.90,-0.18,-0.29,-0.07,0.012,"Add intervention/action space notes"
+EXAMPLE-003,Transformer ICU Mortality,2022,MIMIC-III,18000,Deep Learning,Transformer,"Time series vitals + labs",Mortality,AUROC,0.88,0.27,0.16,0.38,0.002,"Compare with non-sequential baselines"
+EXAMPLE-004,Causal Forest Ventilation Strategy,2022,HiRID,9400,Causal ML,Causal Forest,"Ventilation settings + blood gases",Ventilator-free days,Mean difference,1.90,0.15,0.04,0.26,0.018,"Stratified by ARDS severity"
+EXAMPLE-005,Bayesian Shock Prediction,2023,eICU-CRD,22000,Bayesian,Hierarchical Model,"Hemodynamics + medications",Shock onset,AUROC,0.81,0.10,0.01,0.19,0.039,"Posterior uncertainty reported"
+EXAMPLE-006,Survival Model for ICU LOS,2023,MIMIC-IV,30000,Survival Analysis,Cox PH,"Demographics + interventions",Length of stay,C-index,0.73,0.08,0.00,0.16,0.051,"External validation pending"
+EXAMPLE-007,Interpretable Mortality Scoring,2024,AmsterdamUMCdb,7600,Linear Models,Elastic Net,"Labs + age + comorbidity",Mortality,AUROC,0.79,0.06,-0.01,0.13,0.082,"Feature stability emphasized"
+EXAMPLE-008,Multi-task ICU Trajectory Model,2024,MIMIC-IV,25500,Deep Learning,Multi-task LSTM,"Vitals + notes embeddings",Organ failure progression,Macro F1,0.66,0.19,0.08,0.30,0.009,"Jointly predicts mortality and SOFA"

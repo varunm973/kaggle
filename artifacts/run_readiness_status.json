@@ -1,0 +1,10 @@
+{
+  "run_mode_requested": "demo",
+  "data_source_used": "synthetic_demo_mode",
+  "real_data_validation_passed": false,
+  "next_actions": [
+    "Set data.ingestion.mode to 'real_data' in src/config.yaml.",
+    "Provide local ICU CSV files or enable Kaggle pull with a configured dataset.",
+    "Re-run notebook from the top and confirm data_source_used is not synthetic."
+  ]
+}

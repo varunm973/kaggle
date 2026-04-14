@@ -1,0 +1,60 @@
+{
+  "layer_1_patient_state_encoder": {
+    "latent_dim": 32,
+    "num_samples": 300
+  },
+  "layer_2_temporal_disease_progression": {
+    "mse": 0.44713637232780457,
+    "rmse": 0.6686825646955397
+  },
+  "layer_3_treatment_effect_model": {
+    "ipw_ate": 0.05516502976072067,
+    "uplift_mean": -0.05695244370294839,
+    "uplift_median": -0.04864440753644966,
+    "uplift_p90": 0.19587454673513618
+  },
+  "layer_4_rl_policy_optimization": {
+    "action_space": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "q_iters": 10
+  },
+  "layer_5_outcome_risk_estimator": {
+    "mean_risk": 0.6365839268397916,
+    "mean_survival_probability": 0.3634160731602084
+  },
+  "artifacts_dir": "D:\\kaggle\\artifacts",
+  "disclaimer": "Research demonstration only. Not for clinical deployment.",
+  "evaluation": {
+    "baseline_classifier": {
+      "accuracy": 0.8333333333333334,
+      "precision": 0.8333333333333334,
+      "recall": 0.9210526315789473,
+      "f1": 0.875,
+      "roc_auc": 0.9078947368421053
+    },
+    "digital_twin_policy": {
+      "n_samples": 300,
+      "auroc_adverse_outcome": 0.8255920073010231,
+      "c_index_proxy": 0.6514301837548054,
+      "policy_value_survival": 0.34509667184120174,
+      "off_policy_ips": 0.4068467629250117,
+      "off_policy_wis": 0.36296522016150257,
+      "off_policy_effective_sample_size": 99.92036724808487,
+      "notes": []
+    }
+  },
+  "run_readiness_status": {
+    "run_mode_requested": "demo",
+    "data_source_used": "synthetic_demo_mode",
+    "real_data_validation_passed": false,
+    "next_actions": [
+      "Set data.ingestion.mode to 'real_data' in src/config.yaml.",
+      "Provide local ICU CSV files or enable Kaggle pull with a configured dataset.",
+      "Re-run notebook from the top and confirm data_source_used is not synthetic."
+    ]
+  }
+}
